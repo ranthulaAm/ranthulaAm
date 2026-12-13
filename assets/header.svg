@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Ranthula Amarasekara — Minimalist Profile Header">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0c"/>
+      <stop offset="55%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#17171d"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#a1a1aa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#d4d4d8" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="218" rx="20" ry="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3.5px;
+      fill: #71717a;
+      opacity: 0;
+      animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+    }
+
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 600;
+      letter-spacing: -0.8px;
+      fill: url(#title-grad);
+      opacity: 0;
+      animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+    }
+
+    .pill-text {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #d4d4d8;
+      letter-spacing: 0.2px;
+    }
+
+    .pill-group {
+      opacity: 0;
+      animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+    }
+
+    .status-dot {
+      fill: #e4e4e7;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+
+    .glow-orb {
+      animation: driftGlow 10s ease-in-out infinite alternate;
+      transform-origin: 450px 80px;
+    }
+
+    .wave-back {
+      animation: waveSlideA 14s ease-in-out infinite alternate;
+    }
+
+    .wave-front {
+      animation: waveSlideB 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes fadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes driftGlow {
+      0% { transform: translate(-24px, -6px) scale(0.96); }
+      100% { transform: translate(24px, 6px) scale(1.06); }
+    }
+
+    @keyframes waveSlideA {
+      0% { transform: translateX(-35px); }
+      100% { transform: translateX(35px); }
+    }
+
+    @keyframes waveSlideB {
+      0% { transform: translateX(30px); }
+      100% { transform: translateX(-30px); }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base obsidian surface -->
+    <rect x="0" y="0" width="900" height="220" fill="url(#bg-grad)"/>
+
+    <!-- Subtle ambient radial light -->
+    <ellipse class="glow-orb" cx="450" cy="70" rx="340" ry="120" fill="url(#ambient-glow)"/>
+
+    <!-- Minimalist animated waves -->
+    <path class="wave-back" d="M-80,165 C120,130 280,195 470,160 C660,125 790,185 980,150 L980,230 L-80,230 Z" fill="url(#wave-2)"/>
+    <path class="wave-front" d="M-80,180 C160,150 320,205 510,175 C700,145 810,195 980,168 L980,230 L-80,230 Z" fill="url(#wave-1)"/>
+
+    <!-- Centerpiece typography -->
+    <text x="450" y="70" text-anchor="middle" class="eyebrow">RANTHULAAM</text>
+    <text x="450" y="118" text-anchor="middle" class="title">Ranthula Amarasekara</text>
+
+    <!-- Minimalist glass pill -->
+    <g class="pill-group">
+      <rect x="292" y="138" width="316" height="30" rx="15" ry="15" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <circle class="status-dot" cx="313" cy="153" r="3.5"/>
+      <text x="458" y="157.5" text-anchor="middle" class="pill-text">Crafting AI Skills, Apps &amp; 3D Tools</text>
+    </g>
+  </g>
+
+  <!-- Crisp 1px hairline border -->
+  <rect x="1" y="1" width="898" height="218" rx="20" ry="20" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+</svg>

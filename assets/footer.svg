@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="100%" role="img" aria-label="Minimalist animated wave footer">
+  <defs>
+    <linearGradient id="footer-wave-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#18181b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#18181b" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="footer-wave-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wave-a {
+      fill: url(#footer-wave-light);
+      animation: driftA 12s ease-in-out infinite alternate;
+    }
+    .wave-b {
+      fill: url(#footer-wave-light);
+      opacity: 0.7;
+      animation: driftB 9s ease-in-out infinite alternate;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .wave-a, .wave-b {
+        fill: url(#footer-wave-dark);
+      }
+    }
+
+    @keyframes driftA {
+      0% { transform: translateX(-30px); }
+      100% { transform: translateX(30px); }
+    }
+
+    @keyframes driftB {
+      0% { transform: translateX(25px); }
+      100% { transform: translateX(-25px); }
+    }
+  </style>
+
+  <path class="wave-a" d="M-60,42 C150,12 320,68 510,36 C700,4 820,56 960,28 L960,85 L-60,85 Z"/>
+  <path class="wave-b" d="M-60,52 C180,28 360,72 540,46 C720,20 830,62 960,40 L960,85 L-60,85 Z"/>
+</svg>
