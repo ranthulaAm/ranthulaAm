@@ -22,18 +22,9 @@
 
 ### About
 
-I'm **Ranthula Senmith Amarasekara** — a software engineer & builder focused on **AI coding agent skills**, **cross-platform desktop/mobile apps**, and **3D creative pipelines**. I care deeply about simplicity, craft, and interfaces that feel calm and intentional.
+I'm **Ranthula Senmith Amarasekara** — a software engineer & builder crafting **AI coding agent skills**, **cross-platform desktop and mobile applications**, and **3D creative pipelines**.
 
----
-
-### Selected Work
-
-| Project | Focus | Link |
-| :--- | :--- | :--- |
-| **Apple Design Skill** | Cross-platform UI/UX reviewer grounded in Apple HIG | [ranthulaAm/apple-design-skill](https://github.com/ranthulaAm/apple-design-skill) |
-| **Agent Skills** | Production-grade engineering skills for AI coding agents | [ranthulaAm/agent-skills](https://github.com/ranthulaAm/agent-skills) |
-| **Ponytail** | Minimalist AI agent discipline — the best code is never written | [ranthulaAm/ponytail](https://github.com/ranthulaAm/ponytail) |
-| **Epson Printing Software** | Offline-first desktop printing & shop POS built with Dart | [ranthulaAm/epsonprinting-software](https://github.com/ranthulaAm/epsonprinting-software) |
+My work centers on building practical, well-crafted tools: from teaching AI coding agents Apple-grade UI/UX discipline and engineering workflows, to shipping offline-first desktop POS and printing software in Dart & Flutter, and engineering automated 3D rendering and video generation studios. I care deeply about simplicity, intentional motion, and software that feels calm to use.
 
 ---
 
