@@ -22,9 +22,9 @@
 
 ### About
 
-I'm **Ranthula Senmith Amarasekara** — a software engineer & builder crafting **AI coding agent skills**, **cross-platform desktop and mobile applications**, and **3D creative pipelines**.
+I'm **Ranthula Senmith Amarasekara** — a **multidisciplinary digital creator & visual designer** specializing in advanced image manipulation, handmade illustrations, lighting, and futuristic or surreal visual concepts.
 
-My work centers on building practical, well-crafted tools: from teaching AI coding agents Apple-grade UI/UX discipline and engineering workflows, to shipping offline-first desktop POS and printing software in Dart & Flutter, and engineering automated 3D rendering and video generation studios. I care deeply about simplicity, intentional motion, and software that feels calm to use.
+Alongside my visual art and [portfolio](https://ranthulaam.github.io/portfolio), I experiment with **3D creative pipelines**, **interactive web design**, and **AI agent design skills** — building practical tools that bridge design craft with modern workflows.
 
 ---
 
